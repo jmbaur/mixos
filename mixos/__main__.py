@@ -1,3 +1,0 @@
-import mixos
-
-mixos.cli()
